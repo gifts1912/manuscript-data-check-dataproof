@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "论文数据核对与表文一致性检查 · DataProof",
+    "description": "论文数据核对与表文一致性检查：对照Word正文与Excel、CSV源表，定位数字和单元格，区分百分点与相对增幅，核对样本量和最优值。换表后复核差异，本机处理。",
+    "detail": "README.zh.md"
+  }
+}

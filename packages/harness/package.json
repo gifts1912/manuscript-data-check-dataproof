@@ -1,0 +1,92 @@
+{
+  "name": "dsh-manuscript-data-check-dataproof",
+  "version": "0.1.1",
+  "description": "Manuscript Data & Excel Check: Compare manuscript numbers with Excel or CSV tables. Trace claims to cells, check percentage points and relative changes, and review updated sheets locally.",
+  "homepage": "https://zhiyuanv.com/dataproof.html",
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/manuscript-data-check-dataproof.git"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "Manuscript Data",
+    "论文数据核对",
+    "manuscript",
+    "data",
+    "dataproof",
+    "数据核对",
+    "论文数据",
+    "论文查错",
+    "论文数据检查",
+    "数值核对",
+    "表文一致性",
+    "数据一致性",
+    "Excel核对",
+    "图表核对",
+    "data check",
+    "paper data",
+    "manuscript data",
+    "number check",
+    "table consistency",
+    "data consistency",
+    "Excel comparison",
+    "data verification",
+    "number verification",
+    "excel",
+    "csv",
+    "spreadsheet",
+    "data-validation",
+    "data-consistency",
+    "manuscript-review",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp",
+    "mcp-server",
+    "vscode",
+    "claude-code",
+    "cursor",
+    "codex",
+    "local-first"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "LICENSE.md",
+    "icon.png",
+    "host.js",
+    "client.js",
+    "bin",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
