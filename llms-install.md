@@ -7,13 +7,13 @@ https://www.zhiyuanv.com/dataproof.html
 For DeepSeek Harness Web, run this in a terminal, then restart the host.
 
 ```sh
-dsh plugin --profile web add dsh-manuscript-data-check-dataproof@0.1.1
+dsh plugin --profile web add dsh-manuscript-data-check-dataproof@0.1.2
 ```
 
 For the desktop app, start the app once and quit it completely before running the desktop command.
 
 ```sh
-dsh plugin --profile desktop add dsh-manuscript-data-check-dataproof@0.1.1
+dsh plugin --profile desktop add dsh-manuscript-data-check-dataproof@0.1.2
 ```
 
 Open a local workspace and look for `/dataproof`. Try the built-in example before choosing files. The panel uses Chinese labels. The example is isolated from your projects.
@@ -36,9 +36,9 @@ Identify the denominator, metric and source cells before judging a discrepancy.
 Use Node.js 24 or later. The first invocation downloads the versioned package from npm. Run an example, list the supported input shapes or start the local workspace.
 
 ```sh
-npx -y manuscript-data-check-dataproof-mcp@0.1.1 demo --json
-npx -y manuscript-data-check-dataproof-mcp@0.1.1 examples --json
-npx -y manuscript-data-check-dataproof-mcp@0.1.1 serve --open
+npx -y manuscript-data-check-dataproof-mcp@0.1.2 demo --json
+npx -y manuscript-data-check-dataproof-mcp@0.1.2 examples --json
+npx -y manuscript-data-check-dataproof-mcp@0.1.2 serve --open
 ```
 
 For Cursor, Claude Code or Codex, use a local stdio MCP server. If your client accepts JSON, merge the entry into the existing server list. Do not replace other server entries.
@@ -50,7 +50,7 @@ For Cursor, Claude Code or Codex, use a local stdio MCP server. If your client a
       "command": "npx",
       "args": [
         "-y",
-        "manuscript-data-check-dataproof-mcp@0.1.1",
+        "manuscript-data-check-dataproof-mcp@0.1.2",
         "mcp"
       ]
     }

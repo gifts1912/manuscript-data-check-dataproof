@@ -1,5 +1,9 @@
 # DataProof
 
+## 0.1.2
+
+Open the plugin from a new right sidebar tab in DeepSeek Harness. Fix the blocked desktop panel and link the practice files. Switch between English and Chinese in the local workspace.
+
 ## 0.1.1
 
 Manuscript Data & Excel Check: Compare manuscript numbers with Excel or CSV tables. Trace claims to cells, check percentage points and relative changes, and review updated sheets locally.
