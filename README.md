@@ -6,6 +6,16 @@ Manuscript Data & Excel Check: Compare manuscript numbers with Excel or CSV tabl
 
 ![Manuscript Data & Excel Check · DataProof — local example with English captions](https://www.zhiyuanv.com/gifs/demo-dataproof-en.gif)
 
+## Try it in DeepSeek Harness
+
+The absolute gain is four percentage points. The relative gain is 4 divided by 80, or 5%. Review the reported 4%.
+
+[See the walkthrough](https://www.zhiyuanv.com/en/deepseek-harness-dataproof-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=dataproof) · [Manuscript verification](https://www.zhiyuanv.com/en/deepseek-harness-manuscript-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=dataproof) · [Practice files](https://www.zhiyuanv.com/assets/harness/dataproof-example.zip)
+
+绝对差是 4 个百分点，相对增幅是 4 ÷ 80 = 5%。原文的相对提升 4% 需要复核。
+
+[操作教程](https://www.zhiyuanv.com/deepseek-harness-dataproof-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=dataproof) · [论文数据核查](https://www.zhiyuanv.com/deepseek-harness-manuscript-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=dataproof) · [练习包](https://www.zhiyuanv.com/assets/harness/dataproof-example.zip)
+
 ## Install
 
 For DeepSeek Harness Web, run this in a terminal, then restart the host.
