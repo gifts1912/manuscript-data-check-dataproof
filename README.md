@@ -180,3 +180,10 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 
 </details>
 <!-- related-plugins:end -->
+
+
+## Pro annual pass · Pro 年会员
+
+免费预览。显示已核、无法匹配和冲突数。预览 3 组原句、源表单元格与数值差异，冲突优先。Pro 可展开其余单元格证据、换表复查或导出差异清单。 **¥39.9/年**，仅本插件有效，到期不自动续费。在插件面板开通或恢复，受限宿主只提供恢复入口。
+
+Preview three comparisons free. Pro includes complete cell evidence, refresh and export. **CNY 39.9/year** for DataProof only. No automatic renewal. Open the plugin panel to purchase or restore access. Some hosts support restoration only.
