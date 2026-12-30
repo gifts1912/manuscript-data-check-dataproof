@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "dataproof",
   "displayName": "Manuscript Data & Excel Check · DataProof",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Manuscript Data & Excel Check: Compare manuscript numbers with Excel or CSV tables. Trace claims to cells, check percentage points and relative changes, and review updated sheets locally.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

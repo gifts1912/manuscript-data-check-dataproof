@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/dataproof",
   "title": "Manuscript Data & Excel Check · DataProof",
   "description": "Manuscript Data & Excel Check — Trace numbers to cells",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "websiteUrl": "https://zhiyuanv.com/dataproof.html",
   "repository": {
     "url": "https://github.com/gifts1912/manuscript-data-check-dataproof",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "manuscript-data-check-dataproof-mcp",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "transport": {
         "type": "stdio"
       },
