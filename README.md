@@ -23,13 +23,13 @@ The absolute gain is four percentage points. The relative gain is 4 divided by 8
 For DeepSeek Harness Web, run this in a terminal, then restart the host.
 
 ```sh
-dsh plugin --profile web add dsh-manuscript-data-check-dataproof@0.1.2
+dsh plugin --profile web add dsh-manuscript-data-check-dataproof@0.1.5
 ```
 
 For the desktop app, start the app once and quit it completely before running the desktop command.
 
 ```sh
-dsh plugin --profile desktop add dsh-manuscript-data-check-dataproof@0.1.2
+dsh plugin --profile desktop add dsh-manuscript-data-check-dataproof@0.1.5
 ```
 
 Open a local workspace and look for `/dataproof`. Try the built-in example before choosing files. The panel uses Chinese labels. The example is isolated from your projects.
@@ -52,9 +52,9 @@ Identify the denominator, metric and source cells before judging a discrepancy.
 Use Node.js 24 or later. The first invocation downloads the versioned package from npm. Run an example, list the supported input shapes or start the local workspace.
 
 ```sh
-npx -y manuscript-data-check-dataproof-mcp@0.1.2 demo --json
-npx -y manuscript-data-check-dataproof-mcp@0.1.2 examples --json
-npx -y manuscript-data-check-dataproof-mcp@0.1.2 serve --open
+npx -y manuscript-data-check-dataproof-mcp@0.1.5 demo --json
+npx -y manuscript-data-check-dataproof-mcp@0.1.5 examples --json
+npx -y manuscript-data-check-dataproof-mcp@0.1.5 serve --open
 ```
 
 For Cursor, Claude Code or Codex, use a local stdio MCP server. If your client accepts JSON, merge the entry into the existing server list. Do not replace other server entries.
@@ -66,7 +66,7 @@ For Cursor, Claude Code or Codex, use a local stdio MCP server. If your client a
       "command": "npx",
       "args": [
         "-y",
-        "manuscript-data-check-dataproof-mcp@0.1.2",
+        "manuscript-data-check-dataproof-mcp@0.1.5",
         "mcp"
       ]
     }
@@ -102,9 +102,9 @@ Files are processed on this computer. Use copies for review. Projects and versio
 在 DeepSeek Harness 中选择与使用环境对应的一条命令，安装后重启。打开本地工作区，输入 `/dataproof`，点击「体验示例」。也可用 Node.js 24 或更高版本启动独立页面。
 
 ```sh
-dsh plugin --profile web add dsh-manuscript-data-check-dataproof@0.1.2
-dsh plugin --profile desktop add dsh-manuscript-data-check-dataproof@0.1.2
-npx -y manuscript-data-check-dataproof-mcp@0.1.2 serve --open
+dsh plugin --profile web add dsh-manuscript-data-check-dataproof@0.1.5
+dsh plugin --profile desktop add dsh-manuscript-data-check-dataproof@0.1.5
+npx -y manuscript-data-check-dataproof-mcp@0.1.5 serve --open
 ```
 
 首次安装需要联网。本机保留项目和版本文件。使用模型前确认宿主的数据发送设置。提交前逐项复核，保留未确认项。反馈时使用虚构数据，避免上传含个人信息的原件。
